@@ -1,0 +1,13 @@
+.venv/
+.venv-sklearn-test/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.DS_Store
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+models/customer_support_bert.keras

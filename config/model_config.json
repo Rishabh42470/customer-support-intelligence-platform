@@ -1,0 +1,10 @@
+{
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "classifier": "KNeighborsClassifier",
+    "num_classes": 77,
+    "embedding_dimension": 384,
+    "n_neighbors": 5,
+    "metric": "cosine",
+    "weights": "distance",
+    "dataset": "Banking77"
+}
